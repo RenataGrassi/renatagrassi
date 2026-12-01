@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 
 
 <div align="center">
 
@@ -21,14 +21,14 @@ I'm an oceanographer (M.Sc.) with 10+ years turning complex ocean data into reli
 
 Today I work as a **Web Developer / Oceanographer Data Engineer at LIOC/UFRJ**. There I maintain a web platform that delivers operational metocean forecasts and time-series visualizations for two big commercial ports in Brazil.
 
-### 🔧 What I do
-- 🌊 **Metocean data pipelines**: ingestion from buoys, ADCPs and APIs, QA/QC, automation and delivery to Google Cloud Storage
-- 📊 **Streamlit tools and dashboards** that make my team's daily routine faster and easier
-- 🌐 **Web development with Ruby on Rails**: from the database to production deploy, including OAuth, video streaming and custom domains
-- ☁️ **Cloud-native scientific data**: netCDF, xarray, Zarr/VirtualiZarr
+###  What I do
+-  **Metocean data pipelines**: ingestion from buoys, ADCPs and APIs, QA/QC, automation and delivery to Google Cloud Storage
+-  **Streamlit tools and dashboards** that make my team's daily routine faster and easier
+-  **Web development with Ruby on Rails**: from the database to production deploy, including OAuth, video streaming and custom domains
+-  **Cloud-native scientific data**: netCDF, xarray, Zarr/VirtualiZarr
 
 
-### 🛠️ Tech stack
+### Tech stack
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
@@ -40,17 +40,17 @@ Today I work as a **Web Developer / Oceanographer Data Engineer at LIOC/UFRJ**. 
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?logo=googlecloud&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-### 🚀 Highlights
+###  Highlights
 - **Metocean forecast platform (LIOC/UFRJ)**: operational forecasts and time series for two Brazilian ports, with a Python pipeline feeding a Rails portal
 - **[Abra Poker Vídeos](https://abrapokervideos.com.br)** *(freelance)*: video-course platform built with Rails and PostgreSQL. It has Google OAuth2 login, Google Drive import, Bunny Stream video CDN, and runs on Render with a custom domain
 - **Streamlit dashboards**: internal tools to make reports and dashboards
-- 🥇 **1st place, PROVI Hackathon (2021)**: back-end developer
-- 🥈 **2nd place, UKHO ADMIRALTY Marine Innovation Programme (2021)**: coastal inundation risk tool for Anguilla. Used tools: Qgis and Python
+-  **1st place, PROVI Hackathon (2021)**: back-end developer
+-  **2nd place, UKHO ADMIRALTY Marine Innovation Programme (2021)**: coastal inundation risk tool for Anguilla. Used tools: Qgis and Python
 
-### 🌍 Background
+###  Background
 I spent years at sea as an **AUV operator and data processor**, working on geophysical, acoustic and oceanographic surveys worldwide. I also worked with buoy, gliders and mooring data, real-time data QA for offshore operations, and climate model outputs.
 
-📫 **Open to freelance and remote contracts** in environmental data, oceanography, developing portals and tools, on Python or Rails development.
+ **Open to freelance and remote contracts** in environmental data, oceanography, developing portals and tools, on Python or Rails development.
 
 ---
 
@@ -60,20 +60,20 @@ Sou oceanógrafa (M.Sc.) com **mais de 10 anos transformando dados oceânicos em
 
 Hoje trabalho como ** Oceanógrafa e Desenvolvedora no LIOC/UFRJ**. Lá desenvolvo e mantenho uma plataforma web com previsões meteoceanográficas operacionais e séries temporais para dois grandes portos comerciais do Brasil.
 
-### 🔧 O que eu faço
-- 🌊 **Pipelines de dados meteoceanográficos**: ingestão de boias, ADCPs e APIs, QA/QC, automação e entrega no Google Cloud Storage
-- 📊 **Ferramentas e dashboards em Streamlit** que deixam a rotina da equipe mais rápida e simples
-- 🌐 **Desenvolvimento web com Ruby on Rails**: do banco de dados ao deploy em produção, incluindo OAuth, streaming de vídeo e domínios próprios
-- ☁️ **Dados científicos cloud-native**: netCDF, xarray, Zarr/VirtualiZarr
+###  O que eu faço
+-  **Pipelines de dados meteoceanográficos**: ingestão de boias, ADCPs e APIs, QA/QC, automação e entrega no Google Cloud Storage
+-  **Ferramentas e dashboards em Streamlit** que deixam a rotina da equipe mais rápida e simples
+-  **Desenvolvimento web com Ruby on Rails**: do banco de dados ao deploy em produção, incluindo OAuth, streaming de vídeo e domínios próprios
+-  **Dados científicos cloud-native**: netCDF, xarray, Zarr/VirtualiZarr
 
-### 🚀 Destaques
+###  Destaques
 - **Plataforma de previsão meteoceanográfica (LIOC/UFRJ)**: previsões operacionais e séries temporais para dois portos brasileiros, com pipeline em Python alimentando um portal em Rails
 - **[Abra Poker Vídeos](https://abrapokervideos.com.br)** *(freelance)*: plataforma de cursos em vídeo feita com Rails e PostgreSQL. Tem login com Google OAuth2, importação do Google Drive e CDN de vídeo Bunny Stream, e roda no Render com domínio próprio
 - **Dashboards em Streamlit**: ferramentas internas para monitorar e explorar dados oceanográficos
-- 🥇 **1º lugar no Hackathon PROVI (2021)**: desenvolvedora back-end
-- 🥈 **2º lugar no UKHO ADMIRALTY Marine Innovation Programme (2021)**: ferramenta de risco de inundação costeira para Anguilla. Ferramentas usadas: QGis e Python
+-  **1º lugar no Hackathon PROVI (2021)**: desenvolvedora back-end
+-  **2º lugar no UKHO ADMIRALTY Marine Innovation Programme (2021)**: ferramenta de risco de inundação costeira para Anguilla. Ferramentas usadas: QGis e Python
 
-### 🌍 Trajetória
+###  Trajetória
 Passei anos embarcada como **operadora de AUV e processadora de dados**, em levantamentos geofísicos, acústicos e oceanográficos pelo mundo. Também trabalhei com dados de boias, gliders e fundeios, controle de qualidade de dados em tempo real para operações offshore  e saídas de modelos climáticos.
 
-📫 **Aberta a projetos freelance e contratos remotos** com dados ambientais, oceanografia, desenvolvimento de portais e ferramentas em Python e Rails.
+ **Aberta a projetos freelance e contratos remotos** com dados ambientais, oceanografia, desenvolvimento de portais e ferramentas em Python e Rails.
