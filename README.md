@@ -58,7 +58,7 @@ I spent years at sea as an **AUV operator and data processor**, working on geoph
 
 Sou oceanógrafa (M.Sc.) com **mais de 10 anos transformando dados oceânicos em produtos confiáveis**: da coleta offshore em navios de pesquisa até o processamento, o QA/QC e a entrega na nuvem e na web.
 
-Hoje trabalho como ** Oceanógrafa e Desenvolvedora no LIOC/UFRJ**. Lá desenvolvo e mantenho uma plataforma web com previsões meteoceanográficas operacionais e séries temporais para dois grandes portos comerciais do Brasil.
+Hoje trabalho como **Oceanógrafa e Desenvolvedora no LIOC/UFRJ**. Lá desenvolvo e mantenho uma plataforma web com previsões meteoceanográficas operacionais e séries temporais para dois grandes portos comerciais do Brasil.
 
 ###  O que eu faço
 -  **Pipelines de dados meteoceanográficos**: ingestão de boias, ADCPs e APIs, QA/QC, automação e entrega no Google Cloud Storage
