@@ -45,7 +45,6 @@ Today I work as a **Web Developer / Oceanographer Data Engineer at LIOC/UFRJ**. 
 - **[Abra Poker Vídeos](https://abrapokervideos.com.br)** *(freelance)*: video-course platform built with Rails and PostgreSQL. It has Google OAuth2 login, Google Drive import, Bunny Stream video CDN, and runs on Render with a custom domain
 - **Streamlit dashboards**: internal tools to make reports and dashboards
 -  **1st place, PROVI Hackathon (2021)**: back-end developer
--  **2nd place, UKHO ADMIRALTY Marine Innovation Programme (2021)**: coastal inundation risk tool for Anguilla. Used tools: Qgis and Python
 
 ###  Background
 I spent years at sea as an **AUV operator and data processor**, working on geophysical, acoustic and oceanographic surveys worldwide. I also worked with buoy, gliders and mooring data, real-time data QA for offshore operations, and climate model outputs.
